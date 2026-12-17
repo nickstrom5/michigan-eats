@@ -2,18 +2,15 @@
 <html lang="en" data-base="/michigan-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YfPxYBJDc639ac4gHFGjFpJLVatKf6JcrBZeF/tuACM='; style-src 'sha256-hO03rV7/BlBo3Bj2h90qHLsl/jsrIjj6SLhKuXYc1IE='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-KWdaUYNlrtvHC+GpGZThYaNE+ej1U64cg04BUOi+Dm8='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant App</title>
-<meta name="description" content="Coneys, square pizza, pasties and pączki: a free iPhone and iPad guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit inspections.">
+<title>Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant Guide</title>
+<meta name="description" content="Coneys, square pizza, pasties and pączki: a free guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit&#x27;s inspection results.">
 <link rel="canonical" href="https://nickstrom5.github.io/michigan-eats/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0d3f63">
-<!-- Smart App Banner: once the App Store Connect record exists, replace APP_ID with the numeric Apple ID and uncomment.
-<meta name="apple-itunes-app" content="app-id=APP_ID">
--->
-<meta property="og:title" content="Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant App">
-<meta property="og:description" content="Coneys, square pizza, pasties and pączki: a free iPhone and iPad guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit inspections.">
+<meta property="og:title" content="Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant Guide">
+<meta property="og:description" content="Coneys, square pizza, pasties and pączki: a free guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit&#x27;s inspection results.">
 <meta property="og:url" content="https://nickstrom5.github.io/michigan-eats/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Michigan Eats">
@@ -23,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Michigan Eats: coneys, pasties &amp; square pizza. Michigan restaurants, with hand-checked coney islands, Detroit-style pizza, pasties and pączki.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant App">
-<meta name="twitter:description" content="Coneys, square pizza, pasties and pączki: a free iPhone and iPad guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit inspections.">
+<meta name="twitter:title" content="Michigan Eats: Coneys, Pasties &amp; Michigan Restaurant Guide">
+<meta name="twitter:description" content="Coneys, square pizza, pasties and pączki: a free guide to 24,809 Michigan restaurants, with hand-checked lists and Detroit&#x27;s inspection results.">
 <meta name="twitter:image" content="https://nickstrom5.github.io/michigan-eats/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CclipPath id='lg-r'%3E%3Crect width='64' height='64' rx='14'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23lg-r)'%3E%3Crect width='64' height='64' fill='%230D3F63'/%3E%3Crect x='8.96' y='29.44' width='46.08' height='8.32' rx='4.16' fill='%23B5452E'/%3E%3Crect x='12.8' y='33.28' width='38.4' height='12.16' rx='4.8' fill='%23F0C98A'/%3E%3Crect x='14.72' y='24.32' width='34.56' height='7.68' rx='3.84' fill='%237A3A1C'/%3E%3Cpath d='M17.92 29.76Q21.44 27.84 24.96 29.76T32 29.76T39.04 29.76T46.08 29.76' fill='none' stroke='%23F4C430' stroke-width='2.13' stroke-linecap='round'/%3E%3Cg fill='%23F7F1E3'%3E%3Crect x='17.28' y='23.81' width='2.75' height='2.75'/%3E%3Crect x='23.68' y='22.85' width='2.75' height='2.75'/%3E%3Crect x='30.08' y='23.81' width='2.75' height='2.75'/%3E%3Crect x='36.48' y='22.85' width='2.75' height='2.75'/%3E%3Crect x='42.88' y='23.81' width='2.75' height='2.75'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="/michigan-eats/favicon-32.png">
@@ -90,10 +87,6 @@
   .step { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .step .n { flex: 0 0 32px; height: 32px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 800; display: grid; place-items: center; }
   .step p { margin: 4px 0 0; color: var(--ink2); }
-  .shots { display: flex; gap: 14px; overflow-x: auto; margin: 0 -20px; padding: 4px 20px 14px; scroll-snap-type: x proximity; list-style: none; }
-  .shots li { flex: 0 0 auto; width: 210px; scroll-snap-align: start; }
-  .shots img { display: block; width: 210px; height: auto; border-radius: 24px; border: 1px solid var(--rule); background: var(--surface2); }
-  .shots p { font-size: 14px; color: var(--muted); margin: 8px 2px 0; }
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .card h3 { font: 400 18px/1.1 var(--head-font); text-transform: uppercase; letter-spacing: .01em; }
@@ -173,27 +166,6 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "MobileApplication",
-   "@id": "https://nickstrom5.github.io/michigan-eats/#app",
-   "name": "Michigan Eats: Restaurants",
-   "alternateName": [
-    "Michigan Eats",
-    "MI Eats",
-    "Michigan Eats: Coneys, Pasties \u0026 Square Pizza"
-   ],
-   "description": "A free guide to 24,809 Michigan restaurants, checked against the state's list of licensed food-service establishments, with hand-checked lists of coney islands, Detroit-style pizza, pasties, pączki and Dearborn's Middle Eastern places, 13 James Beard honorees and the Detroit Health Department's inspection results. Sort by distance, open Apple Maps' live place card for hours and photos, and save places for your next trip.",
-   "url": "https://nickstrom5.github.io/michigan-eats/",
-   "image": "https://nickstrom5.github.io/michigan-eats/og.png",
-   "operatingSystem": "iOS, iPadOS",
-   "applicationCategory": "TravelApplication",
-   "applicationSubCategory": "Food \u0026 Drink",
-   "inLanguage": "en",
-   "publisher": {
-    "@id": "https://nickstrom5.github.io/michigan-eats/#org"
-   },
-   "screenshot": "https://nickstrom5.github.io/michigan-eats/img/screen-home.png"
-  },
-  {
    "@type": "Organization",
    "@id": "https://nickstrom5.github.io/michigan-eats/#org",
    "name": "Michigan Eats",
@@ -223,10 +195,10 @@
    "@id": "https://nickstrom5.github.io/michigan-eats/#website",
    "name": "Michigan Eats",
    "alternateName": [
-    "MI Eats",
-    "Michigan Eats app"
+    "MI Eats"
    ],
    "url": "https://nickstrom5.github.io/michigan-eats/",
+   "description": "A free guide to 24,809 Michigan restaurants, checked against the state's list of licensed food-service establishments, with hand-checked lists of coney islands, Detroit-style pizza, pasties, pączki and Dearborn's Middle Eastern places, 13 James Beard honorees and the Detroit Health Department's inspection results.",
    "inLanguage": "en",
    "publisher": {
     "@id": "https://nickstrom5.github.io/michigan-eats/#org"
@@ -246,7 +218,7 @@
    "name": "Is Michigan Eats free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Completely: no price, no ads, no in-app purchases and no account to create. It's an iPhone and iPad app on its way to the App Store, with no Android version yet; until it's out, the web search here works in any browser."
+    "text": "Completely: no price, no ads and no account to create. It's a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store."
    }
   },
   {
@@ -270,7 +242,7 @@
    "name": "How do I check a Michigan restaurant's inspection?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Michigan has no statewide grade. The Detroit Health Department publishes its inspection results, and for Detroit places the app and this site show the latest routine inspection's result, in compliance or not, with the counts of violations the City cited. Most other health departments offer search pages or reports on their own sites."
+    "text": "Michigan has no statewide grade. The Detroit Health Department publishes its inspection results, and for Detroit places this site shows the latest routine inspection's result, in compliance or not, with the counts of violations the City cited. Most other health departments offer search pages or reports on their own sites."
    }
   },
   {
@@ -278,7 +250,7 @@
    "name": "Does it show ratings and reviews?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not from us. Tapping a place opens Apple Maps' own card inside the app, with Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
+    "text": "Not from us. In the web search, each place links to Apple Maps, which has Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
    }
   },
   {
@@ -286,7 +258,7 @@
    "name": "Does it need my location?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else."
+    "text": "No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us."
    }
   },
   {
@@ -317,11 +289,11 @@
   <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
   <main id="main">
   <section class="hero">
-    <p class="kicker">Michigan Eats: coneys, pasties & square pizza for iPhone and iPad</p>
+    <p class="kicker">Michigan Eats: coneys, pasties & square pizza</p>
     <h1>Michigan restaurants, coneys to pasties</h1>
     <p class="lede">Looking for a coney with everything, a corner square of Detroit-style pizza, a pasty on the way across the Bridge, or a box of pączki on Fat Tuesday? Michigan Eats starts with lists we checked place by place, adds James Beard honorees and the Detroit Health Department's own inspection results, and maps 24,809 restaurants, cafés, bars and bakeries in 988 Michigan towns, 19,642 of them on the state's list of licensed food-service establishments.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Michigan%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a><a class="btn btn-ghost" href="/michigan-eats/explore/">Search on the web</a><span class="pill store-note">No charge, no ads, no sign-in. The App Store release is on its way.</span></div>
-    <ul class="stats" aria-label="What's in the app">
+    <div class="cta-row"><a class="btn" href="/michigan-eats/explore/">Search Michigan restaurants</a><span class="pill">No charge, no ads, no sign-in. Also in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, coming soon to the App Store.</span></div>
+    <ul class="stats" aria-label="What's in the guide">
       <li><b>41</b><span>hand-checked places</span></li>
       <li><b>13</b><span>James Beard honorees</span></li>
       <li><b>1,134</b><span>with a Detroit inspection result</span></li>
@@ -342,16 +314,9 @@
       <li class="step"><div class="n" aria-hidden="true">3</div><div><h3>Head out.</h3><p>Check today's hours and photos on Apple Maps' card, call ahead, get directions, or save the place for the next road trip.</p></div></li>
     </ol>
   </section>
-
-  <section id="screens">
-    <h2>Inside the app</h2>
-    <ul class="shots" tabindex="0" aria-label="Michigan Eats app screenshots">
-      <li><picture><source srcset="/michigan-eats/img/screen-home.webp" type="image/webp"><img src="/michigan-eats/img/screen-home.png" alt="The Michigan Eats home screen: a search box and guide cards for Coney Islands, Detroit-Style Pizza, Pasties and Pączki, each with its count of places." width="480" height="1043" loading="lazy" decoding="async"></picture><p>A guide for each Michigan craving.</p></li><li><picture><source srcset="/michigan-eats/img/screen-coney.webp" type="image/webp"><img src="/michigan-eats/img/screen-coney.png" alt="The hand-checked coney island list in Michigan Eats, nearest first, with each place&#x27;s town, kind and distance." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Coney islands nearest you.</p></li><li><picture><source srcset="/michigan-eats/img/screen-detail.webp" type="image/webp"><img src="/michigan-eats/img/screen-detail.png" alt="American Coney Island in Michigan Eats: its address, coney island tag, a button for Apple Maps&#x27; ratings, hours and photos, Directions and Call buttons, a small map, the hand-checked note and the Detroit Health Department&#x27;s inspection results." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Each place, with the City&#x27;s own inspections.</p></li><li><picture><source srcset="/michigan-eats/img/screen-map.webp" type="image/webp"><img src="/michigan-eats/img/screen-map.png" alt="The Michigan Eats map around downtown Detroit, with pins for hand-checked places and filter buttons for coneys, inspections and honors." width="480" height="1043" loading="lazy" decoding="async"></picture><p>The map, by guide.</p></li><li><picture><source srcset="/michigan-eats/img/screen-honors.webp" type="image/webp"><img src="/michigan-eats/img/screen-honors.png" alt="The James Beard honors list in Michigan Eats." width="480" height="1043" loading="lazy" decoding="async"></picture><p>James Beard honorees.</p></li>
-    </ul>
-  </section>
   <section id="guides">
     <h2>Michigan food guides</h2>
-    <p class="sub">Each of the app's lists has its own page here, free to read.</p>
+    <p class="sub">Each list has its own page here, free to read.</p>
     <div class="grid2">
       <a class="card gc gc-coney" href="/michigan-eats/michigan-coney-islands.html"><b>8</b><h3>Coney islands</h3><p>8 hand-checked places, chili, mustard and onions.</p></a><a class="card gc gc-dpizza" href="/michigan-eats/detroit-style-pizza.html"><b>6</b><h3>Detroit-style pizza</h3><p>6 hand-checked places with the crisp cheese edge.</p></a><a class="card gc gc-pasty" href="/michigan-eats/michigan-pasties.html"><b>4</b><h3>Pasties</h3><p>4 hand-checked places in the U.P..</p></a><a class="card gc gc-paczki" href="/michigan-eats/michigan-paczki.html"><b>13</b><h3>Pączki</h3><p>13 hand-checked places for Fat Tuesday.</p></a><a class="card gc gc-mideast" href="/michigan-eats/dearborn-middle-eastern.html"><b>7</b><h3>Middle Eastern in Dearborn</h3><p>7 hand-checked places, Lebanese to Yemeni.</p></a>
       
@@ -368,28 +333,28 @@
 
   <section id="pricing">
     <h2>Free, with no catch</h2>
-    <p class="sub">The app costs nothing, shows no ads and sells nothing inside, and there's no account to make. The lists ship inside the app, so they open right away and keep working when the signal drops out north of the Bridge.</p>
+    <p class="sub">Michigan Eats costs nothing, shows no ads and sells nothing, and there's no account to make. The guides and the search are open to anyone with a browser. The Eats Ranked app keeps a state's lists on the phone, so they still open when the signal drops out north of the Bridge.</p>
   </section>
 
   <section id="privacy">
-    <h2>What stays on your phone</h2>
-    <p class="sub">Michigan Eats collects nothing about you: no sign-in, no analytics, no ads. Location, if you turn it on, only puts the nearest places first, and your saved places are kept on the phone or iPad. The website has no cookies and no trackers. <a href="/michigan-eats/privacy.html">The privacy policy</a> has the details.</p>
+    <h2>What stays in your browser</h2>
+    <p class="sub">Michigan Eats collects nothing about you: no sign-in, no analytics, no ads, no cookies and no trackers. Location, if you share it, only puts the nearest places first, and it is read inside your browser; the places you save are kept there too. <a href="/michigan-eats/privacy.html">The privacy policy</a> has the details.</p>
   </section>
 
   <section id="faq">
     <h2>Questions</h2>
-    <details><summary>Is Michigan Eats free?</summary><p>Completely: no price, no ads, no in-app purchases and no account to create. It&#x27;s an iPhone and iPad app on its way to the App Store, with no Android version yet; until it&#x27;s out, the web search here works in any browser.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The coney island, Detroit-style pizza, pasty, pączki and Middle Eastern lists are our own research from fall 2026, with a 2025 or 2026 source behind each place: a dated local news story, an official tourism listing or the place&#x27;s own site, and, where the page has no date, an active food-service license or a recent Detroit inspection too. The wider directory of 24,809 restaurants starts from Overture Maps&#x27; open place data, keeps the kinds of listing that proved reliable against the state&#x27;s list of licensed food-service establishments, and adds licensed restaurants from that list.</p></details><details><summary>Where can I get a Detroit coney?</summary><p>Our coney island list has 8 hand-checked places. In the web search, the Coney islands list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Michigan restaurant&#x27;s inspection?</summary><p>Michigan has no statewide grade. The Detroit Health Department publishes its inspection results, and for Detroit places the app and this site show the latest routine inspection&#x27;s result, in compliance or not, with the counts of violations the City cited. Most other health departments offer search pages or reports on their own sites.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. Tapping a place opens Apple Maps&#x27; own card inside the app, with Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
+    <details><summary>Is Michigan Eats free?</summary><p>Completely: no price, no ads and no account to create. It&#x27;s a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The coney island, Detroit-style pizza, pasty, pączki and Middle Eastern lists are our own research from fall 2026, with a 2025 or 2026 source behind each place: a dated local news story, an official tourism listing or the place&#x27;s own site, and, where the page has no date, an active food-service license or a recent Detroit inspection too. The wider directory of 24,809 restaurants starts from Overture Maps&#x27; open place data, keeps the kinds of listing that proved reliable against the state&#x27;s list of licensed food-service establishments, and adds licensed restaurants from that list.</p></details><details><summary>Where can I get a Detroit coney?</summary><p>Our coney island list has 8 hand-checked places. In the web search, the Coney islands list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Michigan restaurant&#x27;s inspection?</summary><p>Michigan has no statewide grade. The Detroit Health Department publishes its inspection results, and for Detroit places this site shows the latest routine inspection&#x27;s result, in compliance or not, with the counts of violations the City cited. Most other health departments offer search pages or reports on their own sites.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. In the web search, each place links to Apple Maps, which has Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
   </section>
 
   <section id="download" class="final">
     <h2>Find your next coney</h2>
-    <p class="sub">The iPhone and iPad app is almost here, and it's free. Ask for early access.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Michigan%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a></div>
+    <p class="sub">Everything here works in your browser today. The same Michigan guide is in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, one free app with the state guides inside, coming soon to the App Store.</p>
+    <div class="cta-row"><a class="btn" href="/michigan-eats/explore/">Search Michigan restaurants</a><a class="btn btn-ghost" href="https://eatsranked.com/#app" rel="noopener">About the Eats Ranked app</a></div>
   </section>
   </main>
   <footer>
     <nav aria-label="Footer">
-      <a href="/michigan-eats/">Michigan Eats app</a>
+      <a href="/michigan-eats/">Michigan Eats home</a>
       <a href="/michigan-eats/explore/">Search Michigan restaurants</a>
       <a href="/michigan-eats/michigan-coney-islands.html">Coney islands</a>
       <a href="/michigan-eats/detroit-style-pizza.html">Detroit-style pizza</a>
@@ -399,26 +364,15 @@
       <a href="/michigan-eats/michigan-james-beard-restaurants.html">James Beard honors</a>
       <a href="/michigan-eats/detroit-restaurant-inspections.html">Detroit restaurant inspections</a>
       <a href="/michigan-eats/cities/">Cities and towns</a>
+      <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked app</a>
       <a href="/michigan-eats/privacy.html">Privacy policy</a>
       <a href="/michigan-eats/terms.html">Terms of use</a>
       <a href="mailto:nick@eatsranked.com">Email us</a>
     </nav>
     <p>Place data: hand-checked research by Michigan Eats (fall 2026); Michigan Department of Agriculture and Rural Development and Michigan's local health departments, Michigan Restaurants and Commissaries (food service licenses); inspection results from the Detroit Health Department and Detroit's copy of the Michigan Liquor Control Commission license list (data.detroitmi.gov); Overture Maps Foundation places (CDLA Permissive 2.0); map outlines © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Not affiliated with or endorsed by the State of Michigan, MDARD, the MLCC, any health department, the City of Detroit, any restaurant or chain, or the James Beard Foundation. James Beard Foundation and James Beard Award are trademarks of the James Beard Foundation. Places open and close, so check before you go.</p>
-    <p>© 2026 Michigan Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, restaurant apps state by state.</p>
+    <p>© 2026 Michigan Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, free restaurant guides state by state.</p>
     <p>Created by <a href="https://work-with-nick.com/" rel="author">Nick Soderstrom</a>.</p>
   </footer>
 </div>
-<script>
-  // Once the App Store listing exists, paste its URL here (looks like https://apps.apple.com/app/id123456789).
-  // Every button switches from "Ask for early access" to "Download on the App Store" automatically (then use Apple's badge artwork,
-  // see store_button() in scripts/make-site.py). Also fill in the apple-itunes-app meta tag in <head> on every page, and put the
-  // MobileApplication "offers" back in the landing page's JSON-LD (re-run scripts/make-site.py after editing it there).
-  var APP_STORE_URL = "";
-  if (APP_STORE_URL) {
-    document.querySelectorAll(".store-btn").forEach(function (b) { b.href = APP_STORE_URL; b.rel = "noopener"; });
-    document.querySelectorAll(".store-label").forEach(function (l) { l.textContent = "Download on the App Store"; });
-    document.querySelectorAll(".store-note").forEach(function (n) { n.textContent = "Free for iPhone and iPad."; });
-  }
-</script>
 </body>
 </html>
